@@ -1,8 +1,8 @@
 # Pizza Sales Analysis (2015)
 
-**Power BI Capstone Project
+**Power BI Capstone Project**
 
-![Pizza Sales Analysis Dashboard](./Screenshot 2026-10-16 140638.png)
+![Dashboard overview](./Screenshot%202026-10-16%20140638.png)
 
 ## Introduction
 
