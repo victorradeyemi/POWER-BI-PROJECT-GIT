@@ -8,7 +8,7 @@
 
 This project analyses pizza sales data from a restaurant for the full year 2015. Four related tables with over 48,000 transaction records were explored to uncover revenue trends, top-performing products, and customer order patterns.
 
-## Project Scope
+## Project Scope 
 
 Using the Pizza Sales Dataset, the project covers:
 
